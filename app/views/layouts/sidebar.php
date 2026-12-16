@@ -4,6 +4,13 @@
             Tất cả Sinh viên
         </a>
     </div>
+    <?php if (($_SESSION['user']['role'] ?? '') === 'admin'): ?>
+        <div class="list-group mb-3">
+            <a href="index.php?action=classes" class="list-group-item list-group-item-action fw-bold">
+                Quản lý lớp học
+            </a>
+        </div>
+    <?php endif; ?>
     <div class="card">
         <div class="card-header bg-secondary text-white fw-bold">
             Lọc theo Lớp

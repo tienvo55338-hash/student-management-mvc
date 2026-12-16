@@ -225,3 +225,15 @@ Dự án Quản lý sinh viên "student-management-mvc" chỉ là một dự án
 **Tuyên bố bản quyền và quyền sử dụng:**   
 - *Mã nguồn do tác giả  ThS. Phạm Thị Trúc Mai biên soạn dùng cho giáo trình Phát triển ứng dụng web mã nguồn mở, bản quyền thuộc về tác giả/nhóm tác giả của cuốn giáo trình này.*  
 - *Sinh viên có quyền Fork Repo về sử dụng và chỉnh sửa thêm. Mọi thay đổi do quá trình chỉnh sửa bổ sung mã nguồn sau này của sinh viên không thuộc trách nhiệm của tác giả gốc.*
+
+## 11. Chức năng quản lý lớp học
+
+Đã bổ sung chức năng quản lý lớp dành cho tài khoản có quyền `admin`:
+
+- Xem danh sách lớp, ngành đào tạo và số lượng sinh viên từng lớp.
+- Thêm lớp mới với mã lớp, tên lớp và ngành học.
+- Chỉnh sửa tên lớp và ngành học (mã lớp được giữ cố định).
+- Xóa lớp khi lớp chưa có sinh viên. Lớp có sinh viên sẽ không thể xóa để tránh mất dữ liệu liên quan.
+- Các thao tác thêm, sửa, xóa sử dụng truy vấn PDO có tham số và kiểm tra CSRF.
+
+Sau khi cập nhật mã nguồn, không cần thay đổi cấu trúc bảng nếu cơ sở dữ liệu đang được tạo theo `database/database.sql`. Đăng nhập bằng tài khoản `admin` để thấy liên kết **Quản lý lớp học**.
